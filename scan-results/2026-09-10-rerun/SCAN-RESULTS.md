@@ -1,6 +1,6 @@
 # Scan results
 
-Passive scans of 36 sites, captured 2026-09-10. Every actionable finding here was verified by hand against the live site. That the scanner still detects real vulnerabilities is shown separately in [DETECTION-VALIDATION.md](DETECTION-VALIDATION.md), because a scanner that reports nothing would also produce a clean-looking page like this one.
+Passive scans of 36 sites, captured 2026-09-10. Every actionable finding here was verified by hand against the live site. That the scanner still detects real vulnerabilities is shown separately in the false-positive audit and retest records ([docs/FALSE-POSITIVE-AUDIT.md](../../docs/FALSE-POSITIVE-AUDIT.md), [docs/RETEST.md](../../docs/RETEST.md)) — note: the `DETECTION-VALIDATION.md` file this sentence originally linked to was never committed to this repository, so the link has been replaced with those records rather than left broken, because a scanner that reports nothing would also produce a clean-looking page like this one.
 
 Passive means HTTP GETs and DNS lookups against publicly served pages. No authentication was attempted, no parameters were manipulated, and no state was altered on any site. Every finding below can be reproduced by anyone with `curl` or `dig`.
 
